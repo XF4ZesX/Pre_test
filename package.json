@@ -1,0 +1,29 @@
+{
+  "name": "pre_test",
+  "version": "1.0.0",
+  "description": "Setup dependencies",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XF4ZesX/Pre_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/XF4ZesX/Pre_test/issues"
+  },
+  "homepage": "https://github.com/XF4ZesX/Pre_test#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.5.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
